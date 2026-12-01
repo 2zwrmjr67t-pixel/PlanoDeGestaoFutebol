@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#100E0E"/>
+  <!-- alças -->
+  <g fill="none" stroke="#C9C1BA" stroke-width="16" stroke-linecap="round">
+    <path d="M168 150 C108 150 104 236 182 262"/>
+    <path d="M344 150 C404 150 408 236 330 262"/>
+  </g>
+  <!-- copa -->
+  <path d="M156 116 H356 V160 C356 236 312 286 256 292 C200 286 156 236 156 160 Z" fill="#F4F1ED"/>
+  <rect x="146" y="106" width="220" height="20" rx="6" fill="#F4F1ED"/>
+  <!-- faixa vermelha -->
+  <path d="M158 168 H354 C352 186 348 200 342 212 H170 C164 200 160 186 158 168 Z" fill="#D3122C"/>
+  <!-- haste -->
+  <path d="M240 290 H272 L266 342 H246 Z" fill="#C9C1BA"/>
+  <ellipse cx="256" cy="342" rx="34" ry="10" fill="#C9C1BA"/>
+  <!-- base -->
+  <path d="M196 362 H316 L326 410 H186 Z" fill="#8E1020"/>
+  <rect x="172" y="406" width="168" height="20" rx="4" fill="#5E0E17"/>
+  <rect x="226" y="378" width="60" height="4" rx="2" fill="#C9C1BA" opacity=".7"/>
+  <!-- brilho -->
+  <path d="M186 140 C186 200 200 236 222 258" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+</svg>
